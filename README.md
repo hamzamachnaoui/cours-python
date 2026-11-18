@@ -9,7 +9,7 @@ Ressources de la série **Cours Python débutant** de la chaîne YouTube **Hamza
 | # | Épisode | Mini-projet | Ressources |
 |---|---|---|---|
 | 1 | Installer Python et écrire ton premier programme | Afficher des messages et calculer | [01-premier-programme](./01-premier-programme) · [▶ vidéo](https://www.youtube.com/watch?v=k2zZPetVR5U) |
-| 2 | Les variables | Une carte de visite | bientôt |
+| 2 | Les variables | Une carte de visite | [02-variables](./02-variables) · [▶ vidéo](https://www.youtube.com/watch?v=gh1iipFCpis) |
 | 3 | input() : parler avec l'utilisateur | Calculer son âge | bientôt |
 | 4 | Les conditions (if / elif / else) | Note → mention | bientôt |
 | 5 | Les boucles (for / while) | Table de multiplication | bientôt |
