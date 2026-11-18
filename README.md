@@ -19,4 +19,10 @@ Ressources de la série **Cours Python débutant** de la chaîne YouTube **Hamza
 | 9 | Lire et écrire un fichier | Carnet de notes | bientôt |
 | 10 | Projet final | Le jeu du nombre mystère | bientôt |
 
+## 🚀 Projets
+
+| Projet | Ce que tu apprends | Ressources |
+|---|---|---|
+| Chatbot IA « Atlas » en 5 niveaux | boucle `while`, dictionnaire, fonction, API Gemini | [projet-chatbot](./projet-chatbot) · [▶ vidéo](https://www.youtube.com/watch?v=drg3MuVs7Po) |
+
 ⭐ Si ce dépôt t'aide, laisse une étoile !
