@@ -28,4 +28,4 @@ python carte.py
 Ajoute ton **âge** et ton **langage préféré** à la carte de visite.
 Essaie d'abord seul, puis compare avec `defi_correction.py`.
 
-⬅️ [Épisode 1](../01-premier-programme) · ➡️ Épisode 3 : `input()`
+⬅️ [Épisode 1](../01-premier-programme) · ➡️ [Épisode 3 : `input()`](../03-input)
